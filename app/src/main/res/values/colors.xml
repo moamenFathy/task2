@@ -6,4 +6,11 @@
     <color name="edit">#ADADAD</color>
     <color name="no_account">#7C7D7E</color>
     <color name="pink">#D5007F</color>
+
+    <color name="auth_label">@color/auth</color>
+    <color name="auth_label2">@color/edit</color>
+    <color name="app_color">@color/pink</color>
+
+    <color name="dark_grey">#222222</color>
+    <color name="gold">#FFD700</color>
 </resources>

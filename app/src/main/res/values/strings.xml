@@ -1,17 +1,24 @@
 <resources>
-    <string name="app_name">Signin</string>
-    <string name="signin_et">Email or mobile number</string>
-    <string name="name">Name</string>
-    <string name="signin_pass">Password</string>
-    <string name="signup">Create Account</string>
-    <string name="up">Sign Up</string>
-    <string name="have_account">Already Have Account? </string>
-    <string name="have_no_account">Have No Account? </string>
-    <string name="home">Home</string>
-    <string name="category">Category</string>
+    <string name="app_name">Movies App</string>
+    <string name="trending">Trending Movies</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="address">Address</string>
+    <string name="signin_label">Sign In</string>
+    <string name="signup_label">Sign Up</string>
+    <string name="signin_et_label">Email or Mobile Number</string>
+    <string name="passowrd">Passworld</string>
+    <string name="have_no_account">Have No Account?</string>
 
+    <string name="create_account">Create Account</string>
+    <string name="signup_name_input">name</string>
+    <string name="signup_email_input">Email</string>
+    <string name="signup_phone_input">Phone</string>
+    <string name="signup_address_input">Address</string>
+    <string name="signup_password_input">Password</string>
+    <string name="have_account">Have Account?</string>
 
+    <string name="home_tab">Home</string>
+    <string name="category_tab">Category</string>
+    <string name="back">← Back</string>
+    <string name="categories">Categories</string>
 </resources>
