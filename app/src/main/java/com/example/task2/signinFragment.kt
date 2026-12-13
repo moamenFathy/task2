@@ -25,7 +25,6 @@ class SigninFragment : Fragment() {
 
     private fun events() {
         binding.tvSignup.setOnClickListener {
-            login()
             findNavController().navigate(R.id.action_signin_to_signup)
         }
 

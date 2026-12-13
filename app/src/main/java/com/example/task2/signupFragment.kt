@@ -1,5 +1,6 @@
 package com.example.task2
 
+import android.content.Context.MODE_PRIVATE
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -25,5 +26,15 @@ class SignupFragment : Fragment() {
         binding.tvSignin.setOnClickListener {
             findNavController().navigateUp()
         }
+
+        binding.sginupBtn.setOnClickListener {
+            login()
+            findNavController().navigate(R.id.action_signupFragment_to_homeFragment)
+        }
+    }
+
+    private fun login() {
+        val sharedPreferences = requireActivity().getSharedPreferences("MovieAppSharedPref", MODE_PRIVATE)
+        sharedPreferences.edit().putBoolean("isLoggedIn", true).apply()
     }
 }
