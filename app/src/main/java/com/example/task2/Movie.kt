@@ -8,4 +8,5 @@ data class Movie(
     val rating: Double,
     val image: String,
     val description: String,
+    val genres: List<String> = emptyList()
 ) : Serializable
